@@ -19,7 +19,7 @@ index.html                 portfolio page
 css/style.css              portfolio styles
 js/main.js                 portfolio scripts
 images/                    optimised photos (WebP), icons, social preview image
-Habibullah_Ansari_Resume.pdf
+Habibullah_Atik_Resume.pdf
 projects/<project>/        index.html, css/, js/, images/ (each project)
 robots.txt, sitemap.xml    SEO files
 404.html                   page shown for wrong links
@@ -30,6 +30,7 @@ Download the repository and open `index.html` in a browser.
 
 ## Notes
 - The demo projects are frontend demos with sample data. Cart, orders and members are stored in the browser only.
+
 
 ## Contact
 ansarihabibullah95374@gmail.com
