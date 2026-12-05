@@ -9,6 +9,7 @@ Responsive portfolio website built with **HTML5, CSS3 and JavaScript** (no frame
 | Project | Live demo | Source code |
 |---|---|---|
 | ShopSphere, e-commerce website | [Open](https://habibullah-ansari.github.io/projects/ecommerce-website/) | [`projects/ecommerce-website`](projects/ecommerce-website) |
+| Travel ticket booking, flights, trains and buses (TripEase) | [Open](https://habibullah-ansari.github.io/projects/travel-booking/) | [`projects/travel-booking`](projects/travel-booking) |
 | Spice Route Kitchen, restaurant website | [Open](https://habibullah-ansari.github.io/projects/restaurant-website/) | [`projects/restaurant-website`](projects/restaurant-website) |
 | TableTap, restaurant management (frontend demo) | [Open](https://habibullah-ansari.github.io/projects/restaurant-management/) | [`projects/restaurant-management`](projects/restaurant-management) |
 | IronFit, gym management (frontend demo) | [Open](https://habibullah-ansari.github.io/projects/gym-management/) | [`projects/gym-management`](projects/gym-management) |
@@ -30,7 +31,6 @@ Download the repository and open `index.html` in a browser.
 
 ## Notes
 - The demo projects are frontend demos with sample data. Cart, orders and members are stored in the browser only.
-
 
 ## Contact
 ansarihabibullah95374@gmail.com
