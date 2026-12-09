@@ -31,6 +31,7 @@ Download the repository and open `index.html` in a browser.
 
 ## Notes
 - The demo projects are frontend demos with sample data. Cart, orders and members are stored in the browser only.
+- Built with the help of AI tools (Claude by Anthropic) and customised by me.
 
 ## Contact
 ansarihabibullah95374@gmail.com
