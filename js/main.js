@@ -164,7 +164,7 @@
     if (e.key === "Escape") menu(false);
   });
   addEventListener("resize", function () {
-    if (innerWidth > 1000) menu(false);
+    if (innerWidth > 1180) menu(false);
   });
   // Resume download (the PDF file is stored next to index.html)
   function downloadResume() {
@@ -343,3 +343,11 @@
       "Opening WhatsApp with your details.";
   };
 })();
+
+// service buttons pre-select the project type in the contact form
+document.querySelectorAll(".svc-cta").forEach(function (a) {
+  a.addEventListener("click", function () {
+    var sel = document.getElementById("ft");
+    if (sel) sel.value = a.dataset.type;
+  });
+});
